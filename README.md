@@ -1,6 +1,8 @@
 # The small judge
 
-Code and outputs for the video "The small judge" on the YouTube channel The Control Room, about the 17-million-line Lean proof of the Riemann Hypothesis announced on 20 November 2026 and how proof checkers judge it.
+Video: [5 Checkers Said Yes. Why Is Riemann Still Unsolved?](https://youtu.be/93lJ5dYZyUE)
+
+Code and outputs for that video (working title "The small judge") on the YouTube channel The Control Room, about the 17-million-line Lean proof of the Riemann Hypothesis announced on 20 November 2026 and how proof checkers judge it.
 
 Nothing here checks the Riemann proof itself. A full check needs about 100 GB of memory (see Andrew Sutherland's verification page, math.mit.edu/~drew/grh). These are small, runnable demonstrations of the mechanisms the video talks about.
 
